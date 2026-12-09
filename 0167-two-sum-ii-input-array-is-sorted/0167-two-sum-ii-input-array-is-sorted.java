@@ -1,12 +1,12 @@
 class Solution {
-    public int[] twoSum(int[] numbers, int target) {
+    public int[] twoSum(int[] n, int target) {
 
         int i = 0;
-        int j= numbers.length - 1;//n-1;
+        int j= n.length-1;;
 
         while (i < j) {
 
-            int sum = numbers[i] + numbers[j];
+            int sum = n[i] + n[j];
 
             if (sum == target) {
                 return new int[]{i + 1, j + 1};
