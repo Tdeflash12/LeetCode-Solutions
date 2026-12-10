@@ -1,21 +1,21 @@
 class Solution {
     public int[] twoSum(int[] n, int target) {
 
-        int i = 0;
-        int j= n.length-1;;
+        int low = 0;
+        int high= n.length-1;;
 
-        while (i < j) {
+        while (low < high) {
 
-            int sum = n[i] + n[j];
+            int sum = n[low] + n[high];
 
             if (sum == target) {
-                return new int[]{i + 1, j + 1};
+                return new int[]{low + 1, high + 1};
             }
             else if (sum < target) {
-                i++;
+                low++;
             }
             else {
-                j--;
+                high--;
             }
         }
 
